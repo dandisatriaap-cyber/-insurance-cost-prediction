@@ -1,0 +1,1 @@
+Add the completed Google Colab notebook here as insurance_cost_prediction.ipynb. It should document data inspection, EDA, preprocessing, model comparison, cross-validation, hyperparameter tuning, evaluation, and model export.
